@@ -1,0 +1,9 @@
+# Exclude All
+
+*
+!*/
+!.gitignore
+!LICENSE
+!README.md
+!*.rs
+!Cargo.*
